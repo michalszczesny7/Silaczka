@@ -4,15 +4,10 @@ Materiały projektu aplikacji siłownianej — szybkie przejście do makiet i mo
 
 ## Pliki projektu
 
-| Materiał | Plik | Co znajdziesz |
-| --- | --- | --- |
-| Makiety aplikacji | [Silaczka.pdf](Silaczka.pdf) | Makiety w formacie PDF. |
-| Model danych | [poprawiony model danych silaczka.png](poprawiony%20model%20danych%20silaczka.png) | Diagram encji, ich pól oraz relacji. |
-
-## Gdzie szukać?
-
-- **Widoki aplikacji:** otwórz [makiety w PDF](Silaczka.pdf).
-- **Struktura danych i powiązania:** otwórz [diagram modelu danych](poprawiony%20model%20danych%20silaczka.png). Diagram obejmuje katalog ćwiczeń, planowanie i realizację treningów, lokalizacje siłowni oraz profil i postępy użytkownika.
+| Materiał          | Plik                                                                               | Co znajdziesz                        |
+| ----------------- | ---------------------------------------------------------------------------------- | ------------------------------------ |
+| Makiety aplikacji | [Silaczka.pdf](Silaczka.pdf)                                                       | Makiety w formacie PDF.              |
+| Model danych      | [poprawiony model danych silaczka.png](poprawiony%20model%20danych%20silaczka.png) | Diagram encji, ich pól oraz relacji. |
 
 ## Podgląd modelu danych
 
