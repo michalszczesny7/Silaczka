@@ -1,6 +1,6 @@
 # Siłaczka
 
-Materiały projektu aplikacji siłownianej — szybkie przejście do makiet i modelu danych.
+Materiały projektu aplikacji siłownianej.
 
 ## Pliki projektu
 
